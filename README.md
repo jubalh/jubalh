@@ -16,3 +16,17 @@ My awesome lists:
 * [awesome-os](https://github.com/jubalh/awesome-os) - operating systems
 * [awesome-package-maintainer](https://github.com/jubalh/awesome-package-maintainer) - package maintenance
 * [awesome-plymouth](https://github.com/jubalh/awesome-plymouth) - graphical boot animation
+
+For fun, old stuff and half finished dumps:
+* [hh](https://github.com/jubalh/hh) - minimalist filesystem-based XMPP client
+* [susevim](https://github.com/jubalh/susevim) - bugzilla/changes file support
+* [iberian](https://github.com/jubalh/iberians) - The Settlers of Catan clone
+* [xmppdbg](https://github.com/jubalh/xmppdbg) - XMPP debugger
+* [hecht](https://github.com/jubalh/hecht) - cli audiobook player
+* [mish](https://github.com/jubalh/mish) - small custom shell
+* [climbell](https://github.com/jubalh/climbell) - Local Glossika language learning on your terminal
+* [roshi](https://github.com/jubalh/roshi) - cli workout journal
+* [buran](https://github.com/jubalh/buran) - ssh shortout menu
+* [hedwig](https://github.com/jubalh/hedwig) - Extendable XMPP bot
+* [raymario](https://github.com/jubalh/raymario) - Super Mario remake in raylib
+* [dorian](https://github.com/jubalh/dorian) - Raspberry Pi picture frame
